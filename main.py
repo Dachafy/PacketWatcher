@@ -45,12 +45,12 @@ def handle_threshold(analyzer):
 
     # 1. Traffic threshold
     try:
-        current_t = analyzer.get_threshold()
+        current_t = analyzer.threshold_per_sec
         new_t = input(f"New Traffic alert (Current: {current_t} PPS, enter 0 to skip): ").strip()
         # change the threshold to the new threshold
         if new_t != '0' and new_t:
             new_t = int(new_t)
-            if analyzer.set_port_scan_threshold(new_t):
+            if analyzer.set_traffic_threshold(new_t):
                 print(f"[*] Success! Traffic threshold set to {new_t} PPS.")
             else:
                 print(f"[!] Error! Invalid value. Must e positive integer.")

@@ -15,6 +15,7 @@ class Logger:
         if not os.path.exists(LOG_DIR): 
             return 0
         
+        # Adding the scan ID to the file
         for f in os.listdir(LOG_DIR):
             if f.startswith("scan_") and f.endswith(".txt"):
                 try:

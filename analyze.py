@@ -57,7 +57,7 @@ class PacketAnalyzer:
         ttl = "-"
         flags = ""
 
-        # Layer Logic 
+        # Layer Logics
         if pkt.haslayer(IP):
             ip = pkt[IP]
             src, dst, ttl = ip.src, ip.dst, ip.ttl

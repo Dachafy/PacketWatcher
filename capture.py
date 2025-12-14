@@ -62,6 +62,7 @@ class StartCapture:
         return uniq_interfaces
     
     def choose_interface(self):
+        # choose different interfaces
         interfaces_with_mac = self.list_interfaces()
 
         if not interfaces_with_mac:
