@@ -159,7 +159,6 @@ SUPPORTED PROTOCOL FILTERS
 --------------------------------------------------
 - TCP
 - UDP
-- ICMP
 - ARP
 - IPv6
 - ALL
